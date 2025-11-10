@@ -1,0 +1,1 @@
+arn:aws:ecs:us-east-1:041413184981:task/cluster42/32053a8fa96a45c2bc4964195ef0166a
