@@ -1,0 +1,32 @@
+Nome do usuário conectado: StudentRoleDay01/marcosf2_0370f590-3ff5-4a
+Número da conta AWS: 041413184981
+
+◦ EC2
+    URL de acesso: https://us-east-1.console.aws.amazon.com/ec2/home?region=us-east-1#Home:
+    Nome completo: Amazon Elastic Compute Cloud (EC2)
+    Descrição curta dos serviços: Amazon Elastic Compute Cloud (Amazon EC2) offers the broadest and deepest compute platform, with over 600 instance types and a choice of the latest processors, storage, networking, operating systems, and purchase models to help you best match the needs of your workload.
+
+◦ DynamoDB
+    URL de acesso: https://us-east-1.console.aws.amazon.com/dynamodbv2/home?region=us-east-1#service
+    Nome completo: Amazon DynamoDB
+    Descrição curta dos serviços: DynamoDB is a fully managed, key-value, and document database that delivers single-digit-millisecond performance at any scale.
+
+◦ S3
+    URL de acesso: https://us-east-1.console.aws.amazon.com/s3/get-started?region=us-east-1
+    Nome completo: Amazon Simple Storage Service (Amazon S3)
+    Descrição curta dos serviços: Amazon S3 is an object storage service that offers industry-leading scalability, data availability, security, and performance.
+
+◦ ECS
+    URL de acesso: https://us-east-1.console.aws.amazon.com/ecs/v2/getStarted?region=us-east-1
+    Nome completo: Amazon Elastic Container Service
+    Descrição curta dos serviços: Amazon Elastic Container Service (Amazon ECS) is a highly scalable and fast container management service that makes it easy to run, stop, and manage containers on a cluster.
+
+◦ SQS
+    URL de acesso: https://us-east-1.console.aws.amazon.com/sqs/v3/home?region=us-east-1#
+    Nome completo: Simple Queue Service (Amazon SQS)
+    Descrição curta dos serviços: Amazon SQS provides queues for high-throughput, system-to-system messaging. You can use queues to decouple heavyweight processes and to buffer and batch work. Amazon SQS stores messages until microservices and serverless applications process them.
+
+◦ Lambda
+    URL de acesso: https://us-east-1.console.aws.amazon.com/lambda/home?region=us-east-1#/functions
+    Nome completo: Lambda
+    Descrição curta dos serviços: Run code without thinking about servers
