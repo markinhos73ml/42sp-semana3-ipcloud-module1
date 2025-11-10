@@ -1,3 +1,3 @@
-arn:aws:ecs:us-east-1:041413184981:service/cluster42/ex06-destinationsFront-service-0qvf2lb0
-arn:aws:ecs:us-east-1:041413184981:service/cluster42/ex06-Reviews-service-w6xsqx22
-arn:aws:ecs:us-east-1:041413184981:service/cluster42/ex06-weather-service-6rkcetlb
+arn:aws:ecs:us-east-1:329019999583:service/cluster42/weather-task-definition-service-k7v7lx5t
+arn:aws:ecs:us-east-1:329019999583:service/cluster42/reviews-task-definition-service-2us88xn8
+arn:aws:ecs:us-east-1:329019999583:service/cluster42/destinations-task-definition-service-esz1lw13

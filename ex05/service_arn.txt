@@ -1,1 +1,1 @@
-arn:aws:ecs:us-east-1:041413184981:service/cluster42/ex05-service-2wfam3i4
+arn:aws:ecs:us-east-1:329019999583:service/cluster42/tic-tac-toe-task-definition-service-et17hp97

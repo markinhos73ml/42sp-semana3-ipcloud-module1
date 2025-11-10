@@ -1,5 +1,5 @@
-Nome do usuário conectado: StudentRoleDay01/marcosf2_0370f590-3ff5-4a
-Número da conta AWS: 041413184981
+Nome do usuário conectado: StudentRoleDay01/amorgon-_8ef63912-44c2-45
+Número da conta AWS: 329019999583
 
 ◦ EC2
     URL de acesso: https://us-east-1.console.aws.amazon.com/ec2/home?region=us-east-1#Home:
